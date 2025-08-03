@@ -1,0 +1,53 @@
+{
+  "name": "eth-tron",
+  "version": "1.0.0",
+  "main": "hardhat.config.js",
+  "directories": {
+    "doc": "docs",
+    "test": "test"
+  },
+  "scripts": {
+    "test": "hardhat test",
+    "compile": "hardhat compile",
+    "deploy:eth": "hardhat run scripts/deploy-eth.js --network sepolia",
+    "deploy:tron": "node scripts/deploy-tron.js",
+    "deploy:all": "npm run deploy:eth && npm run deploy:tron",
+    "resolver": "node scripts/resolver.js",
+    "demo": "node scripts/demo.js",
+    "demo:quick": "node scripts/demo.js --quick",
+    "demo:simple": "node scripts/simple-demo.js",
+    "demo:live": "node scripts/live-demo.js",
+    "demo:resolver": "node scripts/resolver-demo.js",
+    "create-order": "node scripts/create-order.js",
+    "test-setup": "node scripts/test-setup.js",
+    "summary": "node scripts/summary.js",
+    "start": "npm run resolver",
+    "clean": "hardhat clean",
+    "node": "hardhat node"
+  },
+  "author": "maues",
+  "license": "ISC",
+  "description": "Ethereum-Tron Fusion+ Cross-Chain Swap Extension for 1inch Hackathon",
+  "dependencies": {
+    "@1inch/fusion-sdk": "^2.3.6",
+    "axios": "^1.11.0",
+    "dotenv": "^17.2.1",
+    "ethers": "^6.15.0",
+    "tronweb": "^6.0.4",
+    "ws": "^8.18.3"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "@openzeppelin/contracts": "^5.0.0",
+    "hardhat": "^2.19.0"
+  },
+  "keywords": [
+    "1inch",
+    "fusion-plus",
+    "cross-chain",
+    "ethereum",
+    "tron",
+    "atomic-swap",
+    "hackathon"
+  ]
+}
